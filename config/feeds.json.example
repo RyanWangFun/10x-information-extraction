@@ -1,0 +1,24 @@
+{
+  "feeds": [
+    {
+      "name": "Hacker News - Best",
+      "url": "https://hnrss.org/best",
+      "tags": ["tech", "startup"]
+    },
+    {
+      "name": "MIT Technology Review",
+      "url": "https://www.technologyreview.com/feed/",
+      "tags": ["ai", "tech"]
+    },
+    {
+      "name": "Simon Willison's Weblog",
+      "url": "https://simonwillison.net/atom/everything/",
+      "tags": ["ai", "programming"]
+    },
+    {
+      "name": "3Blue1Brown (YouTube)",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCYO_jab_esuFRV4b17AJtAw",
+      "tags": ["math", "education"]
+    }
+  ]
+}

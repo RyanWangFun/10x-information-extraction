@@ -1,0 +1,31 @@
+# Environment
+.env
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Data & Logs
+data/
+logs/
+*.db
+*.sqlite*
+
+# Sensitive configs
+config/feeds.json
+config/settings.json
+cookies.txt
+follow.opml
+*.plist
+
+# OS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+
+# Internal dev files
+dev-logs/
+CLAUDE.md
+PROJECT_VISION.md

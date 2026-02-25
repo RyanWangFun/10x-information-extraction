@@ -1,0 +1,8 @@
+{
+  "max_articles_per_feed": 3,
+  "max_clipper_articles": 5,
+  "storage_path": "./data",
+  "obsidian_vault_path": "./output/rssinbox",
+  "inbox_path": "./output/inbox",
+  "generate_digest": true
+}
